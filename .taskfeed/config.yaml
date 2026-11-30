@@ -11,7 +11,7 @@ execution:
   name: build
 
 scheduler:
-  enabled: true
+  enabled: false
   poll_interval_seconds: 60
   concurrency: 1
 
