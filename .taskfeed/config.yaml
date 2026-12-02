@@ -6,9 +6,13 @@ source:
   labels:
     - agent-ready
 
+# execution:
+#   type: agent
+#   name: build
+
 execution:
-  type: agent
-  name: build
+  type: workflow
+  name: development
 
 scheduler:
   enabled: false
