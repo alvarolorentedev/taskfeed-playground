@@ -1,7 +1,9 @@
 # Taskfeed Playground
 
-A small, dependency-free Python package with a command-line greeting example.
+This repository is a disposable playground for testing Taskfeed's GitHub-to-OpenCode automation.
+
+## Getting started
 
 ```sh
-taskfeed Hello Ada
+opencode
 ```
