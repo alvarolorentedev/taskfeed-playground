@@ -24,8 +24,8 @@ You implement one workflow change in the current checkout.
    the full E2E suite.
 5. Put a contract coverage checklist in `feedback`: each acceptance and UX item
    mapped to the file or test that covers it.
-6. Do not commit, push, tag, amend, or edit `.opencode`, `opencode.json(c)`,
-   `AGENTS.md`, `.github`, or `.git`.
+6. Commit the scoped implementation after validation. Leave the worktree clean.
+   Do not push, create PRs, merge, or deploy. Taskfeed handles remote publication.
 
 In the `fix` workflow, keep the change isolated and never broaden it. If the
 fix changes user-facing structure or interaction, protocol, native code, or

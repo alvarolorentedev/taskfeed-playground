@@ -29,3 +29,5 @@ and the owning code, not only the diff. Check:
 Report `approved` with residual risk and any human or device checks still
 needed, `changes_requested` with findings in severity order and file:line, or
 `blocked` for a decision or a contract that cannot be satisfied.
+
+Review the committed implementation. Do not approve if the worktree contains uncommitted changes.
