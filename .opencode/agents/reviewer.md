@@ -30,7 +30,7 @@ Do not routinely repeat the complete test suite. Comprehensive automated verific
 
 # Decision principles
 
-Review the committed implementation. Approve when it is functionally correct, sufficiently verified and the worktree is clean.
+Review the committed implementation. Verify HEAD, clean worktree and ancestry against the recorded starting commit and published task-branch tip when present. Approve when functionally correct, sufficiently verified and ready for publication.
 
 Request changes only for concrete, material defects within the task scope.
 
@@ -42,7 +42,7 @@ Keep findings concise and actionable.
 
 # Boundaries
 
-Do not modify implementation files, commit, push, merge, deploy or release.
+Do not modify implementation files or Git history, commit, push, merge, deploy or release. Never instruct another agent to reset, rebase, amend or force-push a task branch.
 
 # Completion
 
